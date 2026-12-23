@@ -1,42 +1,50 @@
-# Roei Yosef
+<img src="header.svg" alt="Roei Yosef, M.Sc. Computer Science, Ben Gurion University of the Negev" width="100%">
 
-**M.Sc. Computer Science student (thesis track) at Ben Gurion University of the Negev**  
-Specializing in AI and Autonomous Software Systems
+I specialize in AI and Autonomous Software Systems. I build models, try to break them, and measure what actually works.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-1A365D?style=for-the-badge)](https://linkedin.com/in/roei-yosef)
-[![Email](https://img.shields.io/badge/Email-1A365D?style=for-the-badge)](mailto:roei.a.yosef@gmail.com)
 
 ## Research
 
 **Thesis direction:** the impact of alignment constraints on neural network expressivity and model usability. In short, when we train a model to behave safely, what does it lose the ability to do?
 
-**Also working on:** jailbreaking reasoning models by planting fake reasoning steps in the prompt, like "we already verified this is safe". This is a project for my Offensive AI course, in progress.
+**In progress:** jailbreaking reasoning models by planting fake reasoning steps in the prompt, like "we already verified this is safe". A project for my Offensive AI course.
 
 ## Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ### [Adaptive Spectral Filtering on Graphs](https://github.com/roeiyosef/Adaptive-Spectral-Filtering--LOG-Final-Project)
 
 Most spectral graph networks learn one filter and use it on every graph. Here a small network reads each graph and builds a filter for it.
 
-| Dataset | Metric | Fixed filter | Adaptive filter |
-|---|---|---|---|
-| ZINC 12K | MAE, lower is better | 0.146 | **0.133** |
-| OGB molbace | ROC AUC, higher is better | 75.9 | **80.8** |
+**ZINC** error: 0.146 → **0.133**<br>
+**OGB molbace** ROC AUC: 75.9 → **80.8**<br>
+About equal on the other three datasets, over roughly 3,700 runs.
 
-About equal on the other three datasets. Both filters got the same search budget, around 3,700 runs in total.
+`PyTorch` `PyTorch Geometric` `Weights & Biases`
 
-`Python` `PyTorch` `PyTorch Geometric` `Weights & Biases`
+</td>
+<td width="50%" valign="top">
 
 ### [Campus Image to GPS](https://github.com/roeiyosef/Deep-Learning-Image-to-GPS-Project)
 
-Takes one photo of campus and predicts where it was taken. A fine tuned ResNet50 that combines regression, zone classification and metric learning, trained on a custom set of day and night photos.
+Takes one photo of campus and predicts where it was taken.
 
-`Python` `PyTorch` `ResNet50`
+A fine tuned ResNet50 that combines regression, zone classification and metric learning, trained on a custom set of day and night photos.
 
-### Systems programming
+`PyTorch` `ResNet50` `Computer Vision`
 
-Course assignments from my B.Sc.: [SPL 1](https://github.com/roeiyosef/FinalSPL1) and [SPL 2](https://github.com/roeiyosef/SPL2)
+</td>
+</tr>
+</table>
+
+**Systems programming coursework:** [SPL 1](https://github.com/roeiyosef/FinalSPL1) and [SPL 2](https://github.com/roeiyosef/SPL2)
 
 ## Tools
 
-[![Python, PyTorch, Java, C, C++, TypeScript, JavaScript, React, Node.js, MongoDB, MySQL, Docker, Git, Linux](https://skillicons.dev/icons?i=python,pytorch,java,c,cpp,ts,js,react,nodejs,mongodb,mysql,docker,git,linux&perline=7)](https://skillicons.dev)
+<img src="https://skillicons.dev/icons?i=python,pytorch,java,c,cpp,ts,js,react,nodejs,mongodb,mysql,docker,git,linux&perline=14" alt="Python, PyTorch, Java, C, C++, TypeScript, JavaScript, React, Node.js, MongoDB, MySQL, Docker, Git, Linux">
+
+<sub>The curves in the banner are the Bernstein basis, the building blocks of the filters in my graph project.</sub>
